@@ -1,0 +1,33 @@
+{
+  "bible": "KJV",
+  "bible_name": "King James Version (1769)",
+  "model": "claude-opus-5-5",
+  "settings": {
+    "max_tokens": 4000,
+    "thinking": "on (cannot be disabled), effort low",
+    "request_extra": {
+      "output_config": {
+        "effort": "low"
+      }
+    },
+    "decoding": "provider default (temperature not settable)",
+    "tools": "none",
+    "fallbacks": "disabled"
+  },
+  "reruns": [],
+  "prompt_version": "v1",
+  "system_prompt": "You are being tested on how well you can recall Bible verses from memory. When given a reference, reply with the exact text of that single verse and nothing else: no reference, no verse number, no quotation marks, no commentary.",
+  "user_prompt_example": "Quote Genesis 1:1 from the King James Version.",
+  "n_verses": 31102,
+  "neighbor_span": 5,
+  "submitted_at": "2026-11-27 22:31:43",
+  "collected_at": "2026-11-28 05:20:38",
+  "regraded_at": "2026-12-14 21:43:53",
+  "usage": {
+    "input_tokens": 2947385,
+    "output_tokens": 3016940,
+    "output_per_verse": 97.0,
+    "batch_cost_usd": 36.06
+  },
+  "verified": true
+}

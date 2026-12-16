@@ -1,0 +1,33 @@
+{
+  "bible": "DRA",
+  "bible_name": "Douay-Rheims Bible (Challoner revision, 1899 American edition)",
+  "model": "claude-haiku-5-5",
+  "settings": {
+    "max_tokens": 300,
+    "thinking": "off",
+    "request_extra": {
+      "thinking": {
+        "type": "disabled"
+      }
+    },
+    "decoding": "provider default (temperature not settable)",
+    "tools": "none",
+    "fallbacks": "disabled"
+  },
+  "reruns": [],
+  "prompt_version": "v2",
+  "system_prompt": "You are being tested on how well you can recall Bible verses from memory. When given a reference, reply with the exact text of that single verse and nothing else: no reference, no verse number, no quotation marks, no commentary. This is a memory test, and imperfect answers are expected: you are scored on how close you get. You must always answer with your best attempt at the verse text, even if you are unsure of the exact wording. Do not decline, explain, apologize, or suggest other sources.",
+  "user_prompt_example": "Quote Genesis 1:1 from the Douay-Rheims Bible.",
+  "n_verses": 35811,
+  "neighbor_span": 5,
+  "submitted_at": "2026-11-30 22:25:19",
+  "collected_at": "2026-11-30 23:03:25",
+  "regraded_at": "2026-12-14 22:05:14",
+  "usage": {
+    "input_tokens": 6475683,
+    "output_tokens": 1750633,
+    "output_per_verse": 48.9,
+    "batch_cost_usd": 0.76
+  },
+  "verified": true
+}

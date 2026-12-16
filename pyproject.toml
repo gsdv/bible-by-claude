@@ -1,0 +1,22 @@
+[project]
+name = "bible-by-claude"
+version = "0.1.0"
+description = "How much of the Bible can a language model recite from memory? Ask it one verse at a time and grade the answers."
+requires-python = ">=3.9"
+dependencies = [
+    "anthropic>=0.125.0",
+]
+
+[project.optional-dependencies]
+# local open-weight models on Apple silicon (mlx:<hf-repo>)
+mlx = ["mlx-lm>=0.0.3", "huggingface-hub>=1.8.0"]
+
+[project.scripts]
+bible = "bible_itw.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bible_itw"]

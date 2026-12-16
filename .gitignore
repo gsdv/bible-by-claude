@@ -1,1 +1,8 @@
 .DS_Store
+.venv/
+__pycache__/
+*.pyc
+.env
+# made by the harness: imported Bibles, downloads, and your own runs
+work/
+runs/
